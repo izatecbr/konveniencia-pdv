@@ -1,6 +1,6 @@
-<p align="center"><img src="app/simples-pdv.png" width="96" alt="Simples PDV"></p>
+<p align="center"><img src="app/konveniencia-pdv.png" width="96" alt="Konveniencia PDV"></p>
 
-# Simples PDV
+# Konveniencia PDV
 
 **PDV e controle de estoque gratuito e de código aberto**, com cara de área de trabalho clássica: tela de
 boas-vindas, ícones no papel de parede, menu Iniciar, barra de tarefas e cada módulo numa janela.
@@ -12,7 +12,7 @@ Software livre sob a **GNU GPL v3**: use, estude, modifique e distribua.
 - Os outros computadores, tablets e celulares da loja usam **pelo navegador**.
 - Os dados ficam **na sua máquina**, num arquivo só.
 
-<p align="center"><img src="docs/1.png" alt="A área de trabalho do Simples PDV: ícones, menu Iniciar e barra de tarefas"></p>
+<p align="center"><img src="docs/1.png" alt="A área de trabalho do Konveniencia PDV: ícones, menu Iniciar e barra de tarefas"></p>
 
 ---
 
@@ -20,7 +20,7 @@ Software livre sob a **GNU GPL v3**: use, estude, modifique e distribua.
 
 - [Telas](#telas)
 
-- [O que o Simples PDV faz](#o-que-o-simples-pdv-faz)
+- [O que o Konveniencia PDV faz](#o-que-o-konveniencia-pdv-faz)
 - [Instalação](#instalação)
 - [Primeiro acesso](#primeiro-acesso)
 - [Uso no dia a dia](#uso-no-dia-a-dia)
@@ -64,7 +64,7 @@ Software livre sob a **GNU GPL v3**: use, estude, modifique e distribua.
 
 ---
 
-## O que o Simples PDV faz
+## O que o Konveniencia PDV faz
 
 | Área | Programas |
 |---|---|
@@ -81,7 +81,7 @@ Mais:
 - **Temas** Azul e Cinza, escolhidos no menu Iniciar ou em Configurações › Aparência.
 - Os campos de valor são digitados **como no caixa** (os números entram pela direita: `150` vira `1,50`).
 
-> **NFC-e:** o Simples PDV emite a NFC-e da venda (tecla **F8** no PDV) e imprime o cupom pelo **serviço de emissão
+> **NFC-e:** o Konveniencia PDV emite a NFC-e da venda (tecla **F8** no PDV) e imprime o cupom pelo **serviço de emissão
 > da IzaTec**. Para ativar na sua loja, fale com a equipe: [equipe@iza.tec.br](mailto:equipe@iza.tec.br).
 >
 > **Ainda não tem nesta versão:** Pix com QR Code automático, avisos por WhatsApp e importação da nota de compra (XML).
@@ -113,16 +113,16 @@ Baixe o **Temurin 21** em [adoptium.net](https://adoptium.net/temurin/releases/?
 
 Para conferir, abra o terminal (no Windows, o "Prompt de Comando") e digite `java -version`: deve aparecer `21` ou mais.
 
-### 2. Baixe o Simples PDV
+### 2. Baixe o Konveniencia PDV
 
-1. Na página do projeto, abra **Releases** e baixe o arquivo `simples-pdv.zip` da versão mais recente.
-2. Descompacte numa pasta fixa, por exemplo `C:\SimplesPDV` (Windows) ou `~/SimplesPDV` (Linux e macOS).
+1. Na página do projeto, abra **Releases** e baixe o arquivo `konveniencia-pdv.zip` da versão mais recente.
+2. Descompacte numa pasta fixa, por exemplo `C:\KonvenienciaPDV` (Windows) ou `~/KonvenienciaPDV` (Linux e macOS).
    Evite a pasta Downloads: é ali que os dados vão ficar.
 
 ### 3. Inicie
 
 **Windows:** abra a pasta `app` e dê **dois cliques em `servidor.bat`**. Ele sobe o sistema e, quando estiver pronto,
-abre a janela do Simples PDV (imprimindo o cupom direto na impressora padrão) e cria o atalho **Simples PDV** na área
+abre a janela do Konveniencia PDV (imprimindo o cupom direto na impressora padrão) e cria o atalho **Konveniencia PDV** na área
 de trabalho. Loja com outros computadores? Veja [Outros computadores](#outros-computadores-tablets-e-celulares).
 
 **Linux e macOS:** abra o terminal na pasta `app` e rode:
@@ -133,14 +133,14 @@ chmod +x iniciar.sh   # só na primeira vez
 ```
 
 Uma janela de terminal abre (deixe-a aberta: é o sistema rodando). No Linux e no macOS, o navegador abre sozinho em
-**http://localhost:9191**.
+**http://localhost:9393**.
 
 > **Windows:** na primeira vez, o Firewall do Windows pergunta se libera o Java. Marque **Redes privadas** e clique em
 > **Permitir acesso**. Sem isso, só este computador consegue usar o sistema.
 
 ### 4. Atalho na área de trabalho
 
-No Windows, o `servidor.bat` cria o atalho **Simples PDV** na primeira vez: dois cliques nele sobem o sistema e abrem a
+No Windows, o `servidor.bat` cria o atalho **Konveniencia PDV** na primeira vez: dois cliques nele sobem o sistema e abrem a
 janela (se o sistema já estiver aberto, só abre a janela).
 
 ---
@@ -153,7 +153,7 @@ Entre com:
 |---|---|
 | `admin` | `open` |
 
-O sistema já vem com a loja **Simples PDV** cadastrada. Sugestão de primeiros passos:
+O sistema já vem com a loja **Konveniencia PDV** cadastrada. Sugestão de primeiros passos:
 
 1. **Iniciar › Trocar minha senha**: troque a senha `open` por uma só sua.
 2. **Iniciar › Configurações › Empresa**: os dados da sua loja (razão social, nome fantasia, CNPJ, endereço pelo CEP).
@@ -165,8 +165,8 @@ O sistema já vem com a loja **Simples PDV** cadastrada. Sugestão de primeiros 
 6. **Entradas › Avulsas**: lance o estoque inicial.
 7. **Vendas › PDV**: venda!
 
-> **Segurança:** a senha `open` é pública (está nesta página): troque logo no primeiro acesso. Use o Simples PDV na
-> rede da loja e não deixe a porta 9191 aberta para a internet.
+> **Segurança:** a senha `open` é pública (está nesta página): troque logo no primeiro acesso. Use o Konveniencia PDV na
+> rede da loja e não deixe a porta 9393 aberta para a internet.
 
 ---
 
@@ -174,7 +174,7 @@ O sistema já vem com a loja **Simples PDV** cadastrada. Sugestão de primeiros 
 
 ### Abrir e fechar
 
-- **Abrir:** dois cliques no atalho **Simples PDV** (ou no `servidor.bat`).
+- **Abrir:** dois cliques no atalho **Konveniencia PDV** (ou no `servidor.bat`).
 - **Fechar:** feche a janela do terminal.
 
 ### Outros computadores, tablets e celulares
@@ -186,7 +186,7 @@ por exemplo:
 
 ```
 Nos computadores da loja, use o atalho criado pelo cliente.bat com o endereço desta máquina:
-   http://192.168.0.10:9191
+   http://192.168.0.10:9393
 ```
 
 No próprio servidor, rode também o `cliente.bat` (informe `localhost`) para ter o atalho.
@@ -195,10 +195,10 @@ No próprio servidor, rode também o `cliente.bat` (informe `localhost`) para te
 
 Copie o **`cliente.bat`** (da pasta `app`) para qualquer pasta do outro computador e dê dois cliques. Ele:
 
-1. pergunta o endereço do servidor (o que a janela do `servidor.bat` mostra, ex.: `192.168.0.10`; a porta 9191 entra
+1. pergunta o endereço do servidor (o que a janela do `servidor.bat` mostra, ex.: `192.168.0.10`; a porta 9393 entra
    sozinha);
-2. confere se o Simples PDV responde nesse endereço (se não, avisa e pergunta se cria assim mesmo);
-3. cria o atalho **Simples PDV** na área de trabalho, com o ícone do sistema, abrindo numa janela própria (Edge ou
+2. confere se o Konveniencia PDV responde nesse endereço (se não, avisa e pergunta se cria assim mesmo);
+3. cria o atalho **Konveniencia PDV** na área de trabalho, com o ícone do sistema, abrindo numa janela própria (Edge ou
    Chrome em modo aplicativo, sem barra de endereço) que imprime o cupom direto na impressora padrão. Sem Edge nem
    Chrome, cria um atalho para o navegador padrão.
 
@@ -214,7 +214,7 @@ Na primeira vez, o sistema cria a pasta `app/dados`:
 
 | Arquivo | O que é |
 |---|---|
-| `simples.mv.db` | **o banco de dados** (cadastros, vendas, estoque) |
+| `konveniencia.mv.db` | **o banco de dados** (cadastros, vendas, estoque) |
 | `jwt.chave` | a chave de segurança desta instalação (não compartilhe) |
 
 ### Backup
@@ -232,8 +232,8 @@ Para restaurar: com o sistema fechado, coloque a pasta `dados` copiada de volta 
 
 ### Trocar a porta
 
-O sistema usa a porta **9191**. Para trocar, abra o `servidor.bat` (ou o `iniciar.sh`) num editor de texto e mude a
-linha `PORTA_PADRAO=9191` no começo do arquivo.
+O sistema usa a porta **9393**. Para trocar, abra o `servidor.bat` (ou o `iniciar.sh`) num editor de texto e mude a
+linha `PORTA_PADRAO=9393` no começo do arquivo.
 
 ---
 
@@ -241,10 +241,10 @@ linha `PORTA_PADRAO=9191` no começo do arquivo.
 
 | O que aparece | O que fazer |
 |---|---|
-| "O Simples PDV precisa do Java 21" | Instale o Java 21 (passo 1 da instalação) e abra o `servidor.bat` de novo |
-| "Não achei o simples-pdv.jar nesta pasta" | Você baixou o código-fonte em vez do zip do **Releases**. Baixe o zip, ou gere o jar (veja [Gerar o jar](#gerar-o-jar)) |
-| O navegador não abriu | Abra você mesmo: **http://localhost:9191** |
-| "Port 9191 was already in use" e "O Simples PDV parou" | O sistema já está aberto em outra janela, ou outro programa usa a porta. Feche a outra janela ou [troque a porta](#trocar-a-porta) |
+| "O Konveniencia PDV precisa do Java 21" | Instale o Java 21 (passo 1 da instalação) e abra o `servidor.bat` de novo |
+| "Não achei o konveniencia-pdv.jar nesta pasta" | Você baixou o código-fonte em vez do zip do **Releases**. Baixe o zip, ou gere o jar (veja [Gerar o jar](#gerar-o-jar)) |
+| O navegador não abriu | Abra você mesmo: **http://localhost:9393** |
+| "Port 9393 was already in use" e "O Konveniencia PDV parou" | O sistema já está aberto em outra janela, ou outro programa usa a porta. Feche a outra janela ou [troque a porta](#trocar-a-porta) |
 | Outro computador não acessa | Confira se está na mesma rede, se usou o endereço que o terminal mostrou e se o Firewall do Windows liberou o Java (Painel de Controle › Firewall do Windows › Permitir um aplicativo) |
 | "Sessão expirada" | Entre de novo (a sessão dura 10 horas) |
 
@@ -258,7 +258,7 @@ Não resolveu? [Fale com a gente](#contato).
 
 | Pasta | O que é |
 |---|---|
-| `app/` | o que vai para a loja: `servidor.bat`, `iniciar.sh`, os ícones, a `web` e o `simples-pdv.jar` (gerado pelo build) |
+| `app/` | o que vai para a loja: `servidor.bat`, `iniciar.sh`, os ícones, a `web` e o `konveniencia-pdv.jar` (gerado pelo build) |
 | `app/web/` | a interface: Ext JS 6.2.0 GPL (toolkit classic, do cdnjs) e os arquivos daqui, estáticos e sem build |
 | `api/` | a API: Spring Boot 4, Java 21, H2 ou PostgreSQL. As mesmas rotas e o mesmo JSON da API do IzaPay |
 
@@ -273,12 +273,12 @@ cd api
 mvn package
 ```
 
-- O jar executável sai em **`app/simples-pdv.jar`**, ao lado do `servidor.bat`, do `iniciar.sh` e da `web`. Quem faz isso
+- O jar executável sai em **`app/konveniencia-pdv.jar`**, ao lado do `servidor.bat`, do `iniciar.sh` e da `web`. Quem faz isso
   é o `spring-boot-maven-plugin` no `api/pom.xml` (`<outputDirectory>${project.basedir}/../app</outputDirectory>`).
 - Em `api/target/` fica só o jar intermediário do build (sem as dependências): esse não serve para rodar.
 - Feche o sistema antes do `mvn package`: no Windows, o jar em uso fica travado e o build falha ao substituí-lo.
 
-**Versão para o Releases:** gere o jar e zipe a pasta `app` **sem a pasta `dados`**, com o nome `simples-pdv.zip`.
+**Versão para o Releases:** gere o jar e zipe a pasta `app` **sem a pasta `dados`**, com o nome `konveniencia-pdv.zip`.
 
 ### Desenvolver a web
 
@@ -309,7 +309,7 @@ navegador.
 
 ### API e banco de dados
 
-Por padrão, o banco é **um arquivo** (H2 em `app/dados/simples.mv.db`): nada para instalar, ideal para uma loja.
+Por padrão, o banco é **um arquivo** (H2 em `app/dados/konveniencia.mv.db`): nada para instalar, ideal para uma loja.
 Mas a API usa **JPA/Hibernate e Flyway**, então dá para trocar por **qualquer SGBD** com driver JDBC (PostgreSQL,
 MySQL, MariaDB, SQL Server, Oracle…), só pela configuração:
 
@@ -321,7 +321,7 @@ MySQL, MariaDB, SQL Server, Oracle…), só pela configuração:
    e o Hibernate descobre o dialeto também pela URL: o código Java não muda.
 
 Tudo fica num schema só (`simples`), criado pelo Flyway na primeira subida, já com a carga inicial (`V2__carga.sql`):
-a loja **Simples PDV** e o usuário **admin**.
+a loja **Konveniencia PDV** e o usuário **admin**.
 
 | Tabela | O que guarda |
 |---|---|
@@ -336,14 +336,14 @@ a loja **Simples PDV** e o usuário **admin**.
 A coluna `fiscal` do produto guarda a aba Fiscal (NCM, CSOSN, CFOP...); na operação, as colunas `fiscal_*` ligam a
 venda à NFC-e emitida.
 
-Swagger (a documentação das rotas): http://localhost:9191/swagger-ui.html
+Swagger (a documentação das rotas): http://localhost:9393/swagger-ui.html
 
 ### Configuração (variáveis de ambiente)
 
 | Variável | Padrão | Para quê |
 |---|---|---|
-| `PORT` | `9191` | a porta (nos scripts, a linha `PORTA_PADRAO`) |
-| `DB_URL` | H2 em `./dados/simples` | o banco. PostgreSQL: `jdbc:postgresql://localhost:5432/simples-pdv` |
+| `PORT` | `9393` | a porta (nos scripts, a linha `PORTA_PADRAO`) |
+| `DB_URL` | H2 em `./dados/konveniencia` | o banco. PostgreSQL: `jdbc:postgresql://localhost:5432/konveniencia-pdv` |
 | `DB_USER` / `DB_PASSWORD` | `sa` / vazio | acesso ao banco (no PostgreSQL, o usuário e a senha dele) |
 | `JWT_SECRET` | chave pública de teste | a chave do token. Os scripts (`servidor.bat`, `iniciar.sh`) geram uma só da instalação. Subindo o jar na mão, **troque sempre** (veja abaixo): sem ela vale a chave padrão do repositório, que é pública, e qualquer um consegue montar um token válido |
 | `WEB_DIR` | `./web` | a pasta da web que a API entrega |
@@ -375,7 +375,7 @@ A chave é segredo: não vai para o Git, nem para print ou chat. Fica só na var
 
 ### Publicar em servidor, nuvem ou container
 
-O Simples PDV é **um jar e uma pasta** (`app/simples-pdv.jar` + `app/web`), então roda onde houver Java 21: numa
+O Konveniencia PDV é **um jar e uma pasta** (`app/konveniencia-pdv.jar` + `app/web`), então roda onde houver Java 21: numa
 **VPS** (qualquer provedor), na **Azure**, na **AWS**, no **GCP** ou em **container** (Docker, Kubernetes).
 O que vale em qualquer um deles:
 
@@ -384,7 +384,7 @@ O que vale em qualquer um deles:
 - **Dados persistentes:** se ficar no H2, a pasta `dados` precisa sobreviver a reinícios (um disco ou volume montado
   em `/app/dados`), com backup.
 - **HTTPS:** coloque um proxy reverso (Nginx, Caddy, o Application Gateway da Azure, o Load Balancer da AWS ou do
-  GCP) na frente, com certificado, encaminhando para a porta 9191.
+  GCP) na frente, com certificado, encaminhando para a porta 9393.
 - **Troque a senha `open`** do admin (Iniciar › Trocar minha senha) antes de expor o sistema na internet.
 
 **Container (Docker)**, a partir da pasta `app` já com o jar gerado:
@@ -392,15 +392,15 @@ O que vale em qualquer um deles:
 ```dockerfile
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-COPY simples-pdv.jar ./
+COPY konveniencia-pdv.jar ./
 COPY web ./web
-EXPOSE 9191
-CMD ["java", "-jar", "simples-pdv.jar"]
+EXPOSE 9393
+CMD ["java", "-jar", "konveniencia-pdv.jar"]
 ```
 
 ```bash
-docker build -t simples-pdv app
-docker run -d -p 9191:9191 -e JWT_SECRET="<a sua chave>" -v simples-dados:/app/dados simples-pdv
+docker build -t konveniencia-pdv app
+docker run -d -p 9393:9393 -e JWT_SECRET="<a sua chave>" -v konveniencia-dados:/app/dados konveniencia-pdv
 ```
 
 A mesma imagem serve para os serviços gerenciados de container: **Azure Container Apps** ou App Service,
@@ -408,7 +408,7 @@ A mesma imagem serve para os serviços gerenciados de container: **Azure Contain
 PostgreSQL, Amazon RDS, Cloud SQL).
 
 **VPS** (Ubuntu, por exemplo): instale o Java 21, copie a pasta `app` e rode o `iniciar.sh`. Para subir junto com o
-servidor, crie um serviço do systemd com `WorkingDirectory` na pasta `app`, o `java -jar simples-pdv.jar` e as
+servidor, crie um serviço do systemd com `WorkingDirectory` na pasta `app`, o `java -jar konveniencia-pdv.jar` e as
 variáveis de ambiente.
 
 ### Dados de demonstração
@@ -432,16 +432,16 @@ Só a de produtos: o sistema fica com o cadastro pronto e sem nenhuma operação
 
 **1. Crie o banco e feche o sistema**
 
-Inicie o Simples PDV uma vez (`servidor.bat`), espere abrir o login e **feche a janela do terminal**. Isso cria o
-arquivo `app/dados/simples.mv.db`. Com o sistema aberto, o arquivo fica travado e o DBeaver não conecta.
+Inicie o Konveniencia PDV uma vez (`servidor.bat`), espere abrir o login e **feche a janela do terminal**. Isso cria o
+arquivo `app/dados/konveniencia.mv.db`. Com o sistema aberto, o arquivo fica travado e o DBeaver não conecta.
 
 **2. Descubra o caminho do banco**
 
-É a pasta `app/dados` + `simples` (**sem** o `.mv.db`), escrito com barras normais `/`. Exemplo, se o projeto está
-em `C:\SimplesPDV`:
+É a pasta `app/dados` + `konveniencia` (**sem** o `.mv.db`), escrito com barras normais `/`. Exemplo, se o projeto está
+em `C:\KonvenienciaPDV`:
 
 ```
-C:/SimplesPDV/app/dados/simples
+C:/KonvenienciaPDV/app/dados/konveniencia
 ```
 
 **3. Crie a conexão**
@@ -451,7 +451,7 @@ C:/SimplesPDV/app/dados/simples
 3. Selecione **Conectar por URL** e cole a URL abaixo, trocando o caminho pelo seu:
 
    ```
-   jdbc:h2:file:C:/SimplesPDV/app/dados/simples;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;IFEXISTS=TRUE
+   jdbc:h2:file:C:/KonvenienciaPDV/app/dados/konveniencia;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;IFEXISTS=TRUE
    ```
 
 4. **Usuário:** `sa` | **Senha:** deixe em branco.
@@ -464,13 +464,13 @@ C:/SimplesPDV/app/dados/simples
 **4. Rode os scripts**
 
 1. Com a conexão selecionada: **Arquivo › Abrir arquivo…** e escolha o `docs/demo/carga_produtos.sql`.
-2. No topo do editor, confira se a conexão ativa é a do Simples PDV.
+2. No topo do editor, confira se a conexão ativa é a do Konveniencia PDV.
 3. Execute **como script**: **Alt+X** (ou o botão "Executar script"). Não use Ctrl+Enter, que roda só uma linha.
 4. Quer o movimento também? Abra o `docs/demo/carga_vendas.sql` e execute do mesmo jeito (Alt+X).
 5. Ao terminar sem erro, **desconecte** (botão direito na conexão › **Desconectar**). Se ficar conectado, o
-   Simples PDV não abre, porque o arquivo continua travado.
+   Konveniencia PDV não abre, porque o arquivo continua travado.
 
-**5. Abra o Simples PDV**
+**5. Abra o Konveniencia PDV**
 
 Inicie pelo `servidor.bat` e entre com `admin` / `open`. Comece por **Movimentações** (o dia de vendas), **Produtos**
 e **Entradas › Transferências**.
@@ -479,7 +479,7 @@ e **Entradas › Transferências**.
 
 | O que aparece | O que fazer |
 |---|---|
-| "Database may be already in use" | O Simples PDV (ou outra conexão do DBeaver) está aberto: feche e tente de novo |
+| "Database may be already in use" | O Konveniencia PDV (ou outra conexão do DBeaver) está aberto: feche e tente de novo |
 | "Database ... not found" | O caminho está errado: confira o passo 2 (sem `.mv.db`, com barras `/`) |
 | `Schema "SIMPLES" not found` | Script antigo (anterior a esta versão) e conexão sem os parâmetros da URL. Baixe as cargas atuais, que funcionam com ou sem eles |
 | "Unsupported database file version" | O driver do DBeaver é antigo: em **Editar conexão › Configurações do driver › Bibliotecas**, troque pela versão **2.4.240** do H2 |
@@ -508,7 +508,7 @@ Copyright (C) 2026 IzaTec. Software livre sob a **GNU General Public License v3.
 
 ## Contato
 
-O Simples PDV é um projeto open source desenvolvido pela **IzaTec**.
+O Konveniencia PDV é um projeto open source desenvolvido pela **IzaTec**.
 
 Quer ativar a **emissão de NFC-e** na sua loja? Escreva para [equipe@iza.tec.br](mailto:equipe@iza.tec.br).
 

@@ -1,4 +1,4 @@
--- Simples PDV · núcleo novo (protótipo do domínio, branch newcore), no H2. Só o necessário para ler as notas de
+-- Konveniencia PDV · núcleo novo (protótipo do domínio, branch newcore), no H2. Só o necessário para ler as notas de
 -- compra (XML) e enriquecer as mercadorias. Três contextos, um schema cada:
 --   acesso           a empresa e os usuários (o certificado e a SEFAZ são do serviço de notas, o izapay-nfe)
 --   aquisicao        o que ENTRA: fornecedor, mercadoria (o item como o fornecedor vende), a nota de entrada e a

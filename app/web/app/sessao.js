@@ -1,9 +1,9 @@
-// Sessão do Simples PDV: o token (JWT) e a empresa ativa, guardados no navegador (chaves próprias, separadas do
+// Sessão do Konveniencia PDV: o token (JWT) e a empresa ativa, guardados no navegador (chaves próprias, separadas do
 // izapay-web). Expirou o token: volta ao login
 window.Iza = window.Iza || {}
 
 Iza.sessao = (function () {
-  var CHAVE = 'simples-pdv-sessao'
+  var CHAVE = 'konveniencia-pdv-sessao'
 
   function ler() {
     try {

@@ -1,4 +1,4 @@
-// Formatos do Simples PDV (os mesmos do izapay-web): CPF/CNPJ, celular, CEP e datas
+// Formatos do Konveniencia PDV (os mesmos do izapay-web): CPF/CNPJ, celular, CEP e datas
 window.Iza = window.Iza || {}
 
 // o nome da loja nas telas e nos cupons: fixo por enquanto, no lugar do nome da empresa cadastrada

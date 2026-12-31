@@ -1,4 +1,4 @@
-/* Simples PDV: a tela de boas-vindas, a área de trabalho (papel de parede, ícones), a barra de tarefas, o menu Iniciar
+/* Konveniencia PDV: a tela de boas-vindas, a área de trabalho (papel de parede, ícones), a barra de tarefas, o menu Iniciar
    e os ícones das toolbars (SVG embutido: nenhum arquivo de imagem). Os temas, pela classe no <html>:
    tema-azul (Ext JS classic, faixas azuis e Iniciar verde) e tema-cinza (Ext JS gray: tons claros das janelas e o destaque azul-aço) */
 
@@ -47,7 +47,7 @@ html, body { height: 100%; margin: 0; }
 .bv-logo { width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, #ffd27a, #f08a1c 70%); box-shadow: 0 2px 6px rgba(0,0,0,.35);
   font: italic bold 28px "Trebuchet MS", sans-serif; color: #fff; text-shadow: 1px 1px 2px rgba(0,0,0,.4); }
-.bv-logo::after { content: "S"; }
+.bv-logo::after { content: "K"; }
 .tema-cinza .bv-logo { background: radial-gradient(circle at 35% 30%, #a9c6e0, #3f6f9a 70%); }
 .bv-dica { margin: 26px 0 0; font-size: 18px; }
 .bv-divisa { width: 2px; align-self: stretch; margin: 60px 0;
@@ -98,7 +98,7 @@ html, body { height: 100%; margin: 0; }
 .dk-iniciar.x-btn { height: 36px !important; padding: 0 22px 0 14px !important; border: 0 !important; border-radius: 0 14px 14px 0 !important;
   background: var(--dk-iniciar) !important; box-shadow: inset -2px 0 4px rgba(0,0,0,.25); }
 .dk-iniciar .x-btn-inner { color: #fff !important; font: italic bold 17px "Trebuchet MS", tahoma, sans-serif !important; text-shadow: 1px 1px 2px rgba(0,0,0,.6); }
-.dk-iniciar .x-btn-inner::before { content: "S"; display: inline-block; width: 18px; height: 18px; margin-right: 7px; border-radius: 50%; text-align: center;
+.dk-iniciar .x-btn-inner::before { content: "K"; display: inline-block; width: 18px; height: 18px; margin-right: 7px; border-radius: 50%; text-align: center;
   line-height: 18px; font-size: 12px; background: radial-gradient(circle at 35% 30%, #ffd27a, #f08a1c 70%); }
 .tema-cinza .dk-iniciar .x-btn-inner::before { background: #fff; color: var(--cz-destaque); text-shadow: none; }
 .dk-iniciar.x-btn:hover, .dk-iniciar-aberto.x-btn { filter: brightness(1.1); }

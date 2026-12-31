@@ -1,4 +1,4 @@
-// Tela de boas-vindas do Simples PDV, no espírito das telas de entrada dos desktops antigos: faixa de cima e de baixo,
+// Tela de boas-vindas do Konveniencia PDV, no espírito das telas de entrada dos desktops antigos: faixa de cima e de baixo,
 // a marca à esquerda e, à direita, o usuário, a senha e a seta verde. Login na API
 // (/acessos/login); mais de uma empresa: cada uma vira um cartão para clicar. Senha temporária se troca no izapay-web
 window.Iza = window.Iza || {}
@@ -19,7 +19,7 @@ Iza.login = (function () {
       + '<div class="bv-topo"></div>'
       + '<div class="bv-meio">'
       + '  <div class="bv-esquerda">'
-      + '    <div class="bv-marca"><span class="bv-logo"></span><div><b>Simples</b> PDV<small>by IzaPay</small></div></div>'
+      + '    <div class="bv-marca"><span class="bv-logo"></span><div><b>Konveniencia</b> PDV<small>by IzaPay</small></div></div>'
       + '    <p class="bv-dica" id="bv-dica">Para começar, entre com o seu usuário</p>'
       + '  </div>'
       + '  <div class="bv-divisa"></div>'
@@ -31,7 +31,7 @@ Iza.login = (function () {
       + '</div>'
     document.body.appendChild(raiz)
     raiz.querySelectorAll('[data-tema]').forEach(function (a) {
-      if (a.getAttribute('data-tema') === window.SIMPLES_TEMA)
+      if (a.getAttribute('data-tema') === window.KONVENIENCIA_TEMA)
         a.className = 'ativo'
       a.addEventListener('click', function (e) { e.preventDefault(); Iza.desktop.trocarTema(a.getAttribute('data-tema')) })
     })

@@ -1,7 +1,7 @@
 @echo off
-rem Simples PDV no Windows: o SERVIDOR (o computador que guarda o banco). Dois cliques aqui sobem o sistema.
-rem Loja de um computador só (LOCAL=S, abaixo): este arquivo também abre a janela do Simples PDV quando ele estiver
-rem pronto, imprimindo o cupom direto na impressora padrão, e cria o atalho "Simples PDV" na área de trabalho.
+rem Konveniencia PDV no Windows: o SERVIDOR (o computador que guarda o banco). Dois cliques aqui sobem o sistema.
+rem Loja de um computador só (LOCAL=S, abaixo): este arquivo também abre a janela do Konveniencia PDV quando ele estiver
+rem pronto, imprimindo o cupom direto na impressora padrão, e cria o atalho "Konveniencia PDV" na área de trabalho.
 rem Loja com outros computadores (LOCAL=N): só sobe o sistema; nos outros, rode o cliente.bat (neste também, se quiser).
 rem Precisa só do Java 21 (ou mais novo). Os dados (banco e chave do token) ficam na pasta "dados", ao lado.
 rem Para encerrar, feche a janela preta.
@@ -11,7 +11,7 @@ rem ─── LOCAL: S = só este computador (abre a janela sozinho) | N = a loj
 set "LOCAL=S"
 
 rem ─── porta do sistema (troque aqui se precisar; a variável PORT, se existir, vale mais) ───
-set "PORTA_PADRAO=9191"
+set "PORTA_PADRAO=9393"
 
 rem ─── NFC-e pelo izapay-nfe (a API fiscal da IzaTec): preencha o arquivo dados\nfe.txt (criado na primeira vez) ───
 rem NFE_URL = endereço do izapay-nfe; NFE_TOKEN = o token que a IzaTec entregou à loja. O token fica só na pasta
@@ -19,7 +19,7 @@ rem dados (fora do Git): não escreva aqui.
 
 chcp 65001 >nul
 cd /d "%~dp0"
-title Simples PDV
+title Konveniencia PDV
 if "%PORT%"=="" set "PORT=%PORTA_PADRAO%"
 set "SPDV_BAT=%~f0"
 set "SPDV_PASTA=%~dp0"
@@ -34,7 +34,7 @@ if /i "%LOCAL%"=="S" (
   exit /b 0
 )
 echo.
-echo  O Simples PDV já está rodando em http://localhost:%PORT% (a janela preta dele está aberta).
+echo  O Konveniencia PDV já está rodando em http://localhost:%PORT% (a janela preta dele está aberta).
 echo.
 pause
 exit /b 0
@@ -48,9 +48,9 @@ for /f "delims=." %%m in ("%JV%") do set "JM=%%m"
 if "%JM%"=="" goto semjava
 if %JM% LSS 21 goto semjava
 
-if not exist "simples-pdv.jar" (
+if not exist "konveniencia-pdv.jar" (
   echo.
-  echo  Não achei o simples-pdv.jar nesta pasta.
+  echo  Não achei o konveniencia-pdv.jar nesta pasta.
   echo  Baixe o zip pronto na página de Releases do projeto, ou gere com: cd api ^&^& mvn package
   echo.
   pause
@@ -70,9 +70,9 @@ if not exist "dados\nfe.txt" (
 for /f "usebackq eol=# tokens=1,* delims==" %%a in ("dados\nfe.txt") do set "%%a=%%b"
 
 echo.
-echo  Simples PDV iniciando em http://localhost:%PORT%
+echo  Konveniencia PDV iniciando em http://localhost:%PORT%
 if /i "%LOCAL%"=="S" (
-  echo  A janela do Simples PDV abre sozinha quando estiver pronto.
+  echo  A janela do Konveniencia PDV abre sozinha quando estiver pronto.
 ) else (
   echo  Nos computadores da loja, use o atalho criado pelo cliente.bat com o endereço desta máquina:
   for /f "usebackq delims=" %%i in (`powershell -NoProfile -Command "(Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.IPAddress -notlike '127.*' -and $_.IPAddress -notlike '169.254.*' }).IPAddress"`) do echo    http://%%i:%PORT%
@@ -85,22 +85,22 @@ if /i "%LOCAL%"=="S" (
   set "SPDV_ESPERAR=S"
   start "" /b powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$t = [IO.File]::ReadAllText($env:SPDV_BAT, [Text.Encoding]::UTF8); iex ($t.Substring($t.LastIndexOf('#' + 'POWERSHELL#')))"
 )
-java -jar simples-pdv.jar
+java -jar konveniencia-pdv.jar
 echo.
-echo  O Simples PDV parou.
+echo  O Konveniencia PDV parou.
 pause
 exit /b 0
 
 :semjava
 echo.
-echo  O Simples PDV precisa do Java 21 (ou mais novo) instalado.
+echo  O Konveniencia PDV precisa do Java 21 (ou mais novo) instalado.
 echo  Baixe em https://adoptium.net (Temurin 21, instalador .msi) e rode este arquivo de novo.
 echo.
 pause
 exit /b 1
 
 #POWERSHELL#
-# (daqui para baixo é PowerShell, lido pelo próprio .bat): a janela do Simples PDV neste computador (LOCAL=S)
+# (daqui para baixo é PowerShell, lido pelo próprio .bat): a janela do Konveniencia PDV neste computador (LOCAL=S)
 $ErrorActionPreference = 'SilentlyContinue'
 $porta = [int]$env:SPDV_PORTA
 $url = 'http://localhost:' + $porta + '/'
@@ -121,20 +121,20 @@ foreach ($exe in 'msedge.exe', 'chrome.exe') {
   $p = (Get-ItemProperty $chave -ErrorAction SilentlyContinue).'(default)'
   if ($p -and (Test-Path $p)) { $navegador = $p; break }
 }
-$perfil = Join-Path $env:LOCALAPPDATA 'SimplesPDV\navegador'
+$perfil = Join-Path $env:LOCALAPPDATA 'KonvenienciaPDV\navegador'
 $argumentos = '--app=' + $url + ' --kiosk-printing --user-data-dir="' + $perfil + '"'
 if ($navegador) { Start-Process $navegador $argumentos } else { Start-Process $url }
 
-# na primeira vez, o atalho "Simples PDV" na área de trabalho, apontando para este arquivo (sobe e abre)
-$atalho = Join-Path ([Environment]::GetFolderPath('Desktop')) 'Simples PDV.lnk'
+# na primeira vez, o atalho "Konveniencia PDV" na área de trabalho, apontando para este arquivo (sobe e abre)
+$atalho = Join-Path ([Environment]::GetFolderPath('Desktop')) 'Konveniencia PDV.lnk'
 if (-not (Test-Path $atalho)) {
   $s = (New-Object -ComObject WScript.Shell).CreateShortcut($atalho)
   $s.TargetPath = $env:SPDV_BAT
   $s.WorkingDirectory = $env:SPDV_PASTA
-  $s.Description = 'Simples PDV (sobe o sistema e abre a janela)'
-  # o mesmo ícone do Simples PDV com a tela abóbora: este atalho liga o sistema (o do cliente.bat, verde, só abre a tela)
-  $icone = Join-Path $env:SPDV_PASTA 'simples-pdv-servidor.ico'
-  if (-not (Test-Path $icone)) { $icone = Join-Path $env:SPDV_PASTA 'simples-pdv.ico' }
+  $s.Description = 'Konveniencia PDV (sobe o sistema e abre a janela)'
+  # o mesmo ícone do Konveniencia PDV com a tela abóbora: este atalho liga o sistema (o do cliente.bat, verde, só abre a tela)
+  $icone = Join-Path $env:SPDV_PASTA 'konveniencia-pdv-servidor.ico'
+  if (-not (Test-Path $icone)) { $icone = Join-Path $env:SPDV_PASTA 'konveniencia-pdv.ico' }
   if (Test-Path $icone) { $s.IconLocation = $icone }
   $s.Save()
 }

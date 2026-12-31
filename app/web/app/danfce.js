@@ -1,7 +1,7 @@
 // Os papéis de 80 mm. DANFCE (o cupom da NFC-e) montado a partir do XML autorizado: o que a SEFAZ autorizou, só com o nome
 // fixo da loja (Iza.LOJA) no alto; a razão social e o CNPJ do emitente são obrigatórios. E o cupom não fiscal da venda.
 // Leiaute do Manual do DANFE NFC-e: emitente, itens, totais, pagamento, consulta pela chave, consumidor, protocolo e QR Code.
-// Impressão pelo navegador (iframe escondido + print): pelo atalho "Simples PDV" (--kiosk-printing) sai direto na
+// Impressão pelo navegador (iframe escondido + print): pelo atalho "Konveniencia PDV" (--kiosk-printing) sai direto na
 // impressora PADRÃO do Windows, sem a janela de impressão
 window.Iza = window.Iza || {}
 

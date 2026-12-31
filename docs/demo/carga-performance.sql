@@ -1,5 +1,5 @@
 -- ============================================================================================================
--- Simples PDV (núcleo novo): carga de DEMONSTRAÇÃO para o Desempenho. Dados fictícios de 2026: 19 produtos (sem os
+-- Konveniencia PDV (núcleo novo): carga de DEMONSTRAÇÃO para o Desempenho. Dados fictícios de 2026: 19 produtos (sem os
 -- dados fiscais), 4 atendentes e 5866 vendas com 11744 itens, de 01/01/2026 a 22/12/2026.
 -- O jeito de um mercadinho: bebida e sorvete no calor, café e chocolate no frio, panetone no fim do ano; pico às 18h
 -- nos dias úteis e no fim da manhã no fim de semana. Parte das vendas é do autoatendimento (sem atendente).
@@ -8,10 +8,10 @@
 -- As vendas entram sem nota. NÃO rode no banco de uma loja de verdade: as vendas daqui se misturam com as dela.
 --
 -- Como rodar:
---   1. Abra o Simples PDV, cadastre a empresa e FECHE (o arquivo do banco fica travado enquanto ele roda).
+--   1. Abra o Konveniencia PDV, cadastre a empresa e FECHE (o arquivo do banco fica travado enquanto ele roda).
 --   2. No DBeaver, H2 Embedded, conectar por URL (usuário sa, sem senha; troque o caminho pelo seu):
---        jdbc:h2:file:C:/izapay/simples-pdv/app/dados/simples;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;IFEXISTS=TRUE
---   3. Execute este arquivo como SCRIPT (Alt+X), DESCONECTE e abra o Simples PDV.
+--        jdbc:h2:file:C:/konveniencia/konveniencia-pdv/app/dados/konveniencia;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;IFEXISTS=TRUE
+--   3. Execute este arquivo como SCRIPT (Alt+X), DESCONECTE e abra o Konveniencia PDV.
 -- Rode UMA vez: na segunda, para no primeiro comando (login repetido) sem duplicar nada.
 -- Para tirar a carga, os comandos estão no fim do arquivo.
 -- ============================================================================================================

@@ -18,7 +18,7 @@ Iza.pdv = (function () {
   var FIM = 12 // segundos na tela final
   var SEM_USO = 60 // segundos sem ninguém tocar (e sem itens): volta ao início
   var RENOVAR = 30 * 60000 // ms: a sessão é renovada enquanto a tela está aberta
-  var LIGADO = 'simples-pdv-autoatendimento'
+  var LIGADO = 'konveniencia-pdv-autoatendimento'
   var FIM_COM_NOTA = 30 // com o QR Code na tela: dá tempo de abrir a câmera
   var FRACIONADAS = ['KG', 'G', 'GR', 'L', 'LT', 'ML', 'M']
   // desativado: aparece apagado, sem poder escolher

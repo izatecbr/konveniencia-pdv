@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>izatec</groupId>
-	<artifactId>simples-pdv-api</artifactId>
+	<artifactId>konveniencia-pdv-api</artifactId>
 	<version>1.0</version>
-	<name>simples-pdv-api</name>
-	<description>API do Simples PDV (GPL-3.0-or-later)</description>
+	<name>konveniencia-pdv-api</name>
+	<description>API do Konveniencia PDV (GPL-3.0-or-later)</description>
 	<licenses>
 		<license>
 			<name>GPL-3.0-or-later</name>
@@ -92,7 +92,7 @@
 	</dependencies>
 
 	<build>
-		<finalName>simples-pdv</finalName>
+		<finalName>konveniencia-pdv</finalName>
 		<plugins>
 			<!-- o jar executável sai direto em ../app (junto da web e dos scripts iniciar.bat / iniciar.sh) -->
 			<plugin>

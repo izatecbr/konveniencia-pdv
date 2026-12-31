@@ -1,4 +1,4 @@
-// Campos numéricos do Simples PDV, digitados como no caixa: os dígitos entram pela direita e a vírgula fica fixa
+// Campos numéricos do Konveniencia PDV, digitados como no caixa: os dígitos entram pela direita e a vírgula fica fixa
 // (moeda: 1 -> 0,01 · 15 -> 0,15 · 150 -> 1,50). O valor (getValue) é Number; a tela mostra 1.234,56.
 //   { xtype: 'izamoeda', itemId: 'preco', value: 12.5 }              -> 2 casas
 //   { xtype: 'izaquantidade', itemId: 'minimo', casas: 3 }           -> casas da unidade (Iza.unidade(id).casas)

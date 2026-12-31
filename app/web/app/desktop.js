@@ -1,4 +1,4 @@
-// Área de trabalho do Simples PDV: papel de parede com os atalhos principais (duplo clique abre), as janelas dos módulos
+// Área de trabalho do Konveniencia PDV: papel de parede com os atalhos principais (duplo clique abre), as janelas dos módulos
 // (abrem maximizadas; restaurar volta ao tamanho delas, no centro) e a barra de tarefas embaixo (Iniciar, um botão por
 // janela aberta, empresa e relógio). O Iniciar tem todos os programas por grupo, a empresa, o tema e Sair. Sem admin, só os
 // programas marcados com todos: true. Cada módulo se registra aqui com registrar(id, abrir)
@@ -11,7 +11,7 @@ Iza.indisponivel = function (recurso) {
     icon: Ext.Msg.INFO,
     buttons: Ext.Msg.OK,
     maxWidth: 460,
-    msg: '<b>' + Iza.fmt.html(recurso) + '</b> não está disponível no Simples PDV.<br><br>'
+    msg: '<b>' + Iza.fmt.html(recurso) + '</b> não está disponível no Konveniencia PDV.<br><br>'
       + 'Fale com o time de desenvolvimento da <b>IzaTec</b>: a gente implanta no IzaPay, a versão completa, '
       + 'ou ajuda no seu projeto.<br><br>'
       + 'E-mail: <a href="mailto:equipe@iza.tec.br">equipe@iza.tec.br</a><br>'
@@ -39,7 +39,7 @@ Iza.desktop = (function () {
     { id: 'desempenho', grupo: 'Comercialização', titulo: 'Desempenho', icone: 'performance', dica: 'As vendas mês a mês, os mais vendidos e quanto dura o estoque', atalho: true },
     { id: 'produtos', grupo: 'Comercialização', titulo: 'Produtos', icone: 'produtos', dica: 'O que a loja vende: preço, SKU e fiscal', atalho: true, todos: true },
     { id: 'empresa', grupo: 'Sistema', titulo: 'Empresa', icone: 'empresa', dica: 'Os dados da empresa (o destinatário das notas) e os usuários', atalho: true },
-    { id: 'sobre', grupo: 'Sistema', titulo: 'Sobre o Simples PDV', icone: 'sobre', dica: 'Versão e licença', todos: true },
+    { id: 'sobre', grupo: 'Sistema', titulo: 'Sobre o Konveniencia PDV', icone: 'sobre', dica: 'Versão e licença', todos: true },
   ]
   var admin = false
   var visiveis = function () { return PROGRAMAS.filter(function (p) { return admin || p.todos }) }
@@ -157,10 +157,10 @@ Iza.desktop = (function () {
       + '<div class="dk-menu-empresa">' + html(Iza.LOJA) + '</div>'
       + outras.map(function (e) { return item('empresa:' + e.id, 'empresa', e.nome, 'Trocar para esta') }).join('')
       + '<div class="dk-menu-titulo">Tema</div>'
-      + item('tema:azul', 'tema', 'Azul' + (window.SIMPLES_TEMA === 'azul' ? ' ✓' : ''), 'Ext JS classic')
-      + item('tema:cinza', 'tema', 'Cinza' + (window.SIMPLES_TEMA === 'cinza' ? ' ✓' : ''), 'Ext JS gray')
-      + item('tema:moderno-azul', 'tema', 'Moderno azul' + (window.SIMPLES_TEMA === 'moderno-azul' ? ' ✓' : ''), 'Ext JS neptune')
-      + item('tema:moderno-grafite', 'tema', 'Moderno grafite' + (window.SIMPLES_TEMA === 'moderno-grafite' ? ' ✓' : ''), 'Ext JS neptune')
+      + item('tema:azul', 'tema', 'Azul' + (window.KONVENIENCIA_TEMA === 'azul' ? ' ✓' : ''), 'Ext JS classic')
+      + item('tema:cinza', 'tema', 'Cinza' + (window.KONVENIENCIA_TEMA === 'cinza' ? ' ✓' : ''), 'Ext JS gray')
+      + item('tema:moderno-azul', 'tema', 'Moderno azul' + (window.KONVENIENCIA_TEMA === 'moderno-azul' ? ' ✓' : ''), 'Ext JS neptune')
+      + item('tema:moderno-grafite', 'tema', 'Moderno grafite' + (window.KONVENIENCIA_TEMA === 'moderno-grafite' ? ' ✓' : ''), 'Ext JS neptune')
       + '</div></div>'
       + '<div class="dk-menu-base"><a href="#" class="dk-sair" data-acao="sair"><span class="dk-mi-ico">' + ICONES.sair + '</span>Sair</a></div>'
   }
@@ -189,7 +189,7 @@ Iza.desktop = (function () {
             else if (acao[0] === 'empresa')
               trocarEmpresa(Number(acao[1]))
             else if (acao[0] === 'sair')
-              Ext.Msg.confirm('Sair', 'Encerrar a sessão do Simples PDV?', function (b) { if (b === 'yes') Iza.sessao.sair() })
+              Ext.Msg.confirm('Sair', 'Encerrar a sessão do Konveniencia PDV?', function (b) { if (b === 'yes') Iza.sessao.sair() })
           })
         },
       },
@@ -218,8 +218,8 @@ Iza.desktop = (function () {
 
   // o tema é carregado na abertura da página (index.html): grava a escolha e recarrega
   function trocarTema(tema) {
-    try { localStorage.setItem('simples-pdv-tema', tema) } catch (e) { /* sem armazenamento */ }
-    if (tema !== window.SIMPLES_TEMA)
+    try { localStorage.setItem('konveniencia-pdv-tema', tema) } catch (e) { /* sem armazenamento */ }
+    if (tema !== window.KONVENIENCIA_TEMA)
       window.location.reload()
   }
 
@@ -270,7 +270,7 @@ Iza.desktop = (function () {
 
   function sobre() {
     janela({
-      title: 'Sobre o Simples PDV',
+      title: 'Sobre o Konveniencia PDV',
       iconCls: 'iza-ico-janela',
       maximized: false,
       width: 420,
@@ -279,7 +279,7 @@ Iza.desktop = (function () {
       resizable: false,
       bodyPadding: 18,
       html: '<div class="dk-sobre"><div class="dk-sobre-ico">' + ICONES.sobre + '</div><div>'
-        + '<b>Simples PDV</b><br>Área de trabalho com Ext JS 6.2.0 GPL (toolkit classic).<br><br>'
+        + '<b>Konveniencia PDV</b><br>Área de trabalho com Ext JS 6.2.0 GPL (toolkit classic).<br><br>'
         + 'Software livre sob a GNU GPL v3 (ou posterior). Consome a API do IzaPay.<br><br>'
         + '© 2026 IzaTec</div></div>',
     })
