@@ -1,0 +1,66 @@
+﻿SIMPLES PDV - PDV e controle de estoque gratuito e de código aberto
+Projeto open source desenvolvido pela IzaTec (www.izapay.com.br)
+======================================================================
+
+PRECISA DE
+  Java 21 (ou mais novo) instalado neste computador.
+  Baixe em https://adoptium.net (Temurin 21; no Windows, o instalador .msi).
+
+COMO ABRIR
+  Windows .......: dois cliques em  servidor.bat
+  Linux e macOS .: no terminal, nesta pasta:  ./iniciar.sh
+
+  Deixe a janela preta aberta: é o sistema rodando.
+  Windows: a janela do Simples PDV abre sozinha (o cupom sai direto na
+  impressora padrão) e o atalho "Simples PDV" é criado na área de trabalho:
+  depois, é só abrir por ele.
+  Linux e macOS: o navegador abre sozinho em  http://localhost:9191
+
+PRIMEIRO ACESSO
+  Usuário: admin
+  Senha:   open
+  Depois de entrar: Iniciar > Empresa, com os dados da loja e os usuários.
+  Troque a senha open: aba Usuários, o admin e Definir senha.
+  Administrador faz tudo. Os outros: notas de compra, produtos (menos o
+  preço), repor estoque e autoatendimento.
+
+AUTOATENDIMENTO
+  Entre no sistema e abra o Autoatendimento. Para sair dele, só com usuário
+  e senha: o "Acessar", bem discreto, no canto da tela de boas-vindas.
+  A imagem das boas-vindas é o arquivo  web/imagens/boas-vindas.png :
+  troque por outra com o mesmo nome (deitada, 1920x1080 ou maior) e aperte
+  F5. O texto e o botão ficam por cima, na faixa de baixo.
+
+OUTROS COMPUTADORES, TABLETS E CELULARES DA LOJA
+  No servidor.bat (Bloco de Notas), troque LOCAL=S por LOCAL=N: a janela
+  preta passa a mostrar o endereço para os outros
+  (ex.: http://192.168.0.10:9191), no navegador, na mesma rede.
+  No Windows, na primeira vez, libere o Java no Firewall (Redes privadas).
+
+  Atalho nos outros computadores Windows: copie o arquivo cliente.bat para
+  qualquer pasta do outro computador e dê dois cliques. Ele pergunta o
+  endereço do servidor (ex.: 192.168.0.10) e cria o ícone "Simples PDV" na
+  área de trabalho. Não precisa de Java nesses computadores.
+
+COMO FECHAR
+  Feche a janela preta.
+
+BACKUP (faça todo dia)
+  Com o sistema fechado, copie a pasta  dados  para um pendrive ou nuvem.
+  Ali ficam o banco (simples.mv.db) e a chave de segurança (jwt.chave).
+
+ATALHO COM ÍCONE (Windows)
+  O servidor.bat cria o atalho "Simples PDV" na primeira vez (LOCAL=S).
+  Com LOCAL=N, rode o cliente.bat neste computador (informe localhost).
+
+TROCAR A PORTA
+  Abra o servidor.bat (ou o iniciar.sh) no Bloco de Notas e mude a linha
+  PORTA_PADRAO=9191 no começo do arquivo.
+
+AJUDA, NFC-e, PIX AUTOMÁTICO E VERSÃO COMPLETA (IzaPay)
+  Site ......: www.izapay.com.br
+  E-mail ....: equipe@iza.tec.br
+  WhatsApp ..: (11) 95894-0362
+
+Software livre sob a GNU GPL v3 (veja o arquivo LICENSE do projeto).
+Copyright (C) 2026 IzaTec.
